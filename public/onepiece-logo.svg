@@ -1,26 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 115">
-  <!-- Hat brim -->
-  <ellipse cx="50" cy="34" rx="46" ry="9" fill="#E8B84B"/>
-  <!-- Hat crown -->
-  <path d="M22 34 C21 10 79 10 78 34" fill="#E8B84B"/>
-  <!-- Hat band -->
-  <path d="M22 34 C21 24 79 24 78 34" fill="#CC2200"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 26 460 460">
+  <defs>
+    <linearGradient id="straw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd970"/><stop offset="1" stop-color="#e9a62c"/></linearGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe5ee"/></linearGradient>
+  </defs>
   <!-- Skull -->
-  <ellipse cx="50" cy="72" rx="30" ry="28" fill="#F2F2F2"/>
-
-  <!-- Eyes -->
-  <circle cx="37" cy="66" r="10" fill="#111"/>
-  <circle cx="63" cy="66" r="10" fill="#111"/>
-
-  <!-- Nose -->
-  <path d="M45 80 L50 87 L55 80" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- Jaw -->
-  <path d="M26 88 Q26 108 50 108 Q74 108 74 88" fill="#F2F2F2"/>
-
-  <!-- Teeth dividers -->
-  <line x1="38" y1="88" x2="38" y2="104" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="50" y1="88" x2="50" y2="108" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="62" y1="88" x2="62" y2="104" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M256 140C172 140 118 198 118 272C118 318 138 348 168 364V400C168 424 184 438 206 438H306C328 438 344 424 344 400V364C374 348 394 318 394 272C394 198 340 140 256 140Z" fill="url(#bone)" stroke="#0a1222" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Eyes and nose -->
+  <g fill="#0a1222"><ellipse cx="200" cy="290" rx="37" ry="41"/><ellipse cx="312" cy="290" rx="37" ry="41"/><path d="M256 328L274 356Q256 366 238 356Z" stroke="#0a1222" stroke-width="6" stroke-linejoin="round"/></g>
+  <!-- Teeth -->
+  <path d="M212 392V434M256 392V434M300 392V434" stroke="#0a1222" stroke-width="12" stroke-linecap="round"/>
+  <!-- Straw hat -->
+  <g stroke="#0a1222" stroke-width="14" stroke-linejoin="round">
+    <path d="M44 216C44 186 130 176 256 176S468 186 468 216C468 240 380 236 256 236S44 240 44 216Z" fill="url(#straw)"/>
+    <path d="M136 204C136 112 184 62 256 62S376 112 376 204Q256 226 136 204Z" fill="url(#straw)"/>
+    <path d="M136 204Q134 180 140 156Q256 178 372 156Q378 180 376 204Q256 226 136 204Z" fill="#d62828"/>
+  </g>
 </svg>

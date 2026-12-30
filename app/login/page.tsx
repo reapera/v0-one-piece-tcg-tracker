@@ -55,7 +55,7 @@ export default function LoginPage() {
       <div className="w-full max-w-sm space-y-6">
         <div className="text-center">
           <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl bg-primary/10">
-            <img src="/onepiece-logo.svg" alt="One Piece" className="h-10 w-10" />
+            <img src="/onepiece-logo.svg?v=2" alt="One Piece" className="h-10 w-10" />
           </div>
           <h1 className="text-2xl font-bold text-foreground">My One Piece TCG</h1>
           <p className="mt-1 text-sm text-muted-foreground">

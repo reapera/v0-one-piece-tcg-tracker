@@ -1,29 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
-  <!-- Background -->
-  <rect width="180" height="180" fill="#1a1a2e"/>
-
-  <!-- Hat brim -->
-  <ellipse cx="90" cy="62" rx="70" ry="14" fill="#E8B84B"/>
-  <!-- Hat crown -->
-  <path d="M38 62 C36 18 142 18 142 62" fill="#E8B84B"/>
-  <!-- Hat band (red stripe) -->
-  <path d="M38 62 C36 44 142 44 142 62" fill="#CC2200"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3557"/><stop offset="1" stop-color="#0a1222"/></linearGradient>
+    <linearGradient id="straw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd970"/><stop offset="1" stop-color="#e9a62c"/></linearGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe5ee"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="translate(256 256) scale(0.8) translate(-256 -258)">
+  <!-- Crossbones -->
+  <g fill="#c9d2df"><g transform="rotate(40 256 290)"><rect x="-4" y="272" width="520" height="36" rx="18"/><circle cx="-4" cy="268" r="27"/><circle cx="-4" cy="312" r="27"/><circle cx="516" cy="268" r="27"/><circle cx="516" cy="312" r="27"/></g><g transform="rotate(-40 256 290)"><rect x="-4" y="272" width="520" height="36" rx="18"/><circle cx="-4" cy="268" r="27"/><circle cx="-4" cy="312" r="27"/><circle cx="516" cy="268" r="27"/><circle cx="516" cy="312" r="27"/></g></g>
   <!-- Skull -->
-  <ellipse cx="90" cy="120" rx="42" ry="38" fill="#F2F2F2"/>
-
-  <!-- Eyes -->
-  <circle cx="72" cy="112" r="13" fill="#111"/>
-  <circle cx="108" cy="112" r="13" fill="#111"/>
-
-  <!-- Nose -->
-  <path d="M82 130 L90 140 L98 130" stroke="#111" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- Jaw -->
-  <path d="M52 148 Q52 170 90 170 Q128 170 128 148" fill="#F2F2F2"/>
-
-  <!-- Teeth dividers -->
-  <line x1="72" y1="148" x2="72" y2="167" stroke="#111" stroke-width="3" stroke-linecap="round"/>
-  <line x1="90" y1="148" x2="90" y2="170" stroke="#111" stroke-width="3" stroke-linecap="round"/>
-  <line x1="108" y1="148" x2="108" y2="167" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+  <path d="M256 140C172 140 118 198 118 272C118 318 138 348 168 364V400C168 424 184 438 206 438H306C328 438 344 424 344 400V364C374 348 394 318 394 272C394 198 340 140 256 140Z" fill="url(#bone)" stroke="#0a1222" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Eyes and nose -->
+  <g fill="#0a1222"><ellipse cx="200" cy="290" rx="37" ry="41"/><ellipse cx="312" cy="290" rx="37" ry="41"/><path d="M256 328L274 356Q256 366 238 356Z" stroke="#0a1222" stroke-width="6" stroke-linejoin="round"/></g>
+  <!-- Teeth -->
+  <path d="M212 392V434M256 392V434M300 392V434" stroke="#0a1222" stroke-width="12" stroke-linecap="round"/>
+  <!-- Straw hat -->
+  <g stroke="#0a1222" stroke-width="14" stroke-linejoin="round">
+    <path d="M44 216C44 186 130 176 256 176S468 186 468 216C468 240 380 236 256 236S44 240 44 216Z" fill="url(#straw)"/>
+    <path d="M136 204C136 112 184 62 256 62S376 112 376 204Q256 226 136 204Z" fill="url(#straw)"/>
+    <path d="M136 204Q134 180 140 156Q256 178 372 156Q378 180 376 204Q256 226 136 204Z" fill="#d62828"/>
+  </g>
+  </g>
 </svg>

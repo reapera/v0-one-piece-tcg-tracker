@@ -87,7 +87,7 @@ export default function CardsPage() {
           <div className="flex items-center gap-6">
             <div className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
-                <img src="/onepiece-logo.svg" alt="One Piece" className="h-8 w-8" />
+                <img src="/onepiece-logo.svg?v=2" alt="One Piece" className="h-8 w-8" />
               </div>
               <h1 className="text-xl font-bold text-foreground hidden sm:block">
                 My One Piece TCG
